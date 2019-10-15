@@ -1,9 +1,8 @@
 # Glossary
- **User**:
- **Account**:
- **Basic Account, Basic User**:
- **Comment**: 
- **Sign-up**:
+ **User**: A member of Boğaziçi University can be a user.
+ **Account**: Each user has an account.
+ **Comment**: Users can comment events.
+ **Sign-up**: Users can register with boun id and a password.
 
 *** 
 # Project Requirements
