@@ -32,8 +32,8 @@
 
 #### 1.2.1. Notifications
 -  **1.2.1.1.** The system shall notify users in accordance with alerts.
-#### 1.2.3. Searching
-- **1.2.3.2.** The application shall allow semantic search.
+#### 1.2.2. Searching
+- **1.2.2.2.** The application shall allow semantic search.
 
 ## 2. Non-Functional Requirements
 ## 2.1. Security and Privacy
