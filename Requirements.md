@@ -30,11 +30,11 @@
 - **1.1.5.1.** The system shall allow users to comment on posts.
 
 ### 1.2. System Requirements
-- **1.2.3.2.** The application shall allow semantic search.
 
 #### 1.2.1. Notifications
 -  **1.2.1.1.** The system shall notify users in accordance with alerts.
 #### 1.2.3. Searching
+- **1.2.3.2.** The application shall allow semantic search.
 
 ## 2. Non-Functional Requirements
 ## 2.1. Security and Privacy
