@@ -3,7 +3,9 @@
  **Account**:
  **Basic Account, Basic User**:
  **Comment**: 
- **Sign-up**: 
+ **Sign-up**:
+
+*** 
 # Project Requirements
 ## 1. Functional Requirements
 ### 1.1. User Requirements
@@ -26,3 +28,26 @@
 
 #### 1.1.5. Comments
 - **1.1.5.1.** The system shall allow users to comment on posts.
+
+## 2. Non-Functional Requirements
+## 2.1. Security and Privacy
+   * **2.1.1.** E-mails for registration shall be valid and unique for each user.
+   * **2.1.2.** Passwords shall be 8 characters long at least and contain at least one uppercase letter, one lower case letter and a digit.
+ * **2.1.3.** All passwords shall be encrypted using [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2) and stored in the database.
+   * **2.1.4.** Data of the users shall be protected according to Law on the Protection of Personal Data.
+## 2.2. Performance
+   * **2.2.1.** Response time for any request shall be 5 seconds at most.
+## 2.3. Availability
+   * **2.3.1.** The application shall have web and mobile (Android) versions.
+ * **2.3.2.** The language of the system shall be English but it shall also support Turkish 
+characters.
+
+## 2.4. Annotations
+   * **2.5.1.** The application shall support  W3C Web Annotation Data Model and follow       
+W3C Web Annotation Protocol.
+
+## 2.5. Database 
+   * **2.5.1.** System shall store user information, community information, follower relations, events in the database.
+   * **2.5.2.** Information in the database shall be able to be updated.
+   * **2.5.3.** Database structure shall be as efficient as possible, avoiding unnecessary tables and duplicate columns.
+
