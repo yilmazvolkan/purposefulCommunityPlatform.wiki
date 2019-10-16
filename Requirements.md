@@ -2,7 +2,7 @@
  - **User**: A member of Boğaziçi University can be a user.
  - **Account**: Each user has an account.
  - **Comment**: Users can comment events.
- - **Sign-up**: Users can register with boun id and a password.
+ - **Sign-up**: Users can register with boun email address and a password.
 
 *** 
 # Project Requirements
@@ -56,4 +56,3 @@ W3C Web Annotation Protocol.
    * **2.5.1.** System shall store user information, community information, follower relations, events in the database.
    * **2.5.2.** Information in the database shall be able to be updated.
    * **2.5.3.** Database structure shall be as efficient as possible, avoiding unnecessary tables and duplicate columns.
-
