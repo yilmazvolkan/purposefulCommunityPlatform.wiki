@@ -20,8 +20,12 @@
 * **3.5.** We discussed on creating a 'post'. For instance, if a person wants to share his/her tea experience, he/she need to determine title, contents with tags, and he/she need to add 'tea' object. When 'tea' object is added to a post, a dropdown menu should show which options does she/he has. Some fields might be name of tea, kind, color, etc.
 * **3.6.** We discussed on search property might be w.r.t. tags and community specific data types and their fields.
 * **3.7.** We discussed on certain standarts:
-* **3.7.1**
+  * **3.7.1** [Activity Streams 2.0](https://www.w3.org/TR/activitystreams-core/)
+  * **3.7.2** [Dokieli](https://dokie.li)
+  * **3.7.2** [MIT Solid Project](https://solid.mit.edu)
 
+
+![Meeting Notes](https://github.com/yilmazvolkan/communityPlatform/blob/master/res/meeting1.jpg)
 ## 4. Actions
 
 |    ID    | Who | What | Deadline | 
