@@ -7,4 +7,4 @@ Welcome to the Community Platform Project wiki page!
 # Project
 * [Requirements](https://github.com/yilmazvolkan/communityPlatform/wiki/Requirements)
 * [Personas and User Stories](https://github.com/yilmazvolkan/communityPlatform/wiki/Personas)
-* [Personas and User Stories](https://github.com/yilmazvolkan/communityPlatform/wiki/Mockups)
+* [Mockups](https://github.com/yilmazvolkan/communityPlatform/wiki/Mockups)
