@@ -4,13 +4,13 @@
 
 ## Background
 
-* Aslıhan is 26 years old and she was moved from South Korea. Her father is from Turkey. She loves drinking coffee and trying new coffee recipes. She likes travelling and spend time on coffee shops. She wants to find and meet people like her to share her experience. She also want to create events for tasting different coffee flavors.
+* Aslıhan is 26 years old and she was moved from South Korea. Her father is from Turkey. She loves drinking coffee and trying new coffee recipes. She likes travelling and spending time in coffee shops. She wants to find and meet people like her to share her experience. She also wants to create events for tasting different coffee flavors to discuss on unique features of coffee beans. 
 
 ## Goals
 
 * Aslıhan wants to create a community called "coffee lovers".
-* She wants to add coffee item so that when a person wants to share a post, he/she needs to select particular features from menu that is determined by Aslıhan. 
+* She wants to add coffee item so that when a person wants to share a post, he/she needs to select particular features from the menu that is determined by Aslıhan. 
 
 ## User Story
 
-Aslıhan logs into system with her boun.edu.tr university mail address on her Android mobile phone. Then she create a community called "coffee lovers". Afterwards, she wants to determine coffee item that is going to be used when somebody creates a post.
+Aslıhan logs into system with her "boun.edu.tr" university mail address on her Android mobile phone. Then she creates a community called "coffee lovers". Afterwards, she wants to determine coffee item that is going to be used when somebody creates a post. She enters some fields and possible values for each field.
