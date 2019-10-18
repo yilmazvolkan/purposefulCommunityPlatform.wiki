@@ -23,7 +23,7 @@
   * **3.7.1** [Activity Streams 2.0](https://www.w3.org/TR/activitystreams-core/)
   * **3.7.2** [Dokieli](https://dokie.li)
   * **3.7.2** [MIT Solid Project](https://solid.mit.edu)
-
+* **3.8.** We determined 2 mockup scenarios. First one is creating a community page and then creating a community specific data type. Second one is creating a post in the community.
 
 ![Meeting Notes](https://github.com/yilmazvolkan/communityPlatform/blob/master/res/meeting1.jpg)
 ## 4. Actions
