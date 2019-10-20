@@ -12,7 +12,7 @@
 <img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario1/createCommunity.jpeg" width="250">
 
 * After Aslıhan successfully managed to create new community called "Coffee lovers", she now wants to determine one of the community specific data.
-<img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario1/Create%20Data%20Type.PNG?raw=true" width="250">
+<img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario1/Create%20Post.PNG?raw=true" width="250">
 
 * Then, she creates the initial post of community.
 <img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario1/Create%20Post.PNG?raw=true" width="250">
