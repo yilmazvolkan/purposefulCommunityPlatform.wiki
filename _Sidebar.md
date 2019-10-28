@@ -1,5 +1,9 @@
 # Documents
 
+# Meetings
+* [Week 1 Meeting](https://github.com/yilmazvolkan/communityPlatform/wiki/Week-1-Meeting)
+* [Week 2 Meeting](https://github.com/yilmazvolkan/communityPlatform/wiki/Week-2-Meeting)
+
 # Project
 
 * [Requirements](https://github.com/yilmazvolkan/communityPlatform/wiki/Requirements)
