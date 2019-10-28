@@ -26,7 +26,9 @@
 # Scenario 2 (Aslıhan Keskin)
 ## Preconditions
 *  Halim has already been registered to community.
+
 ## Flow
+
 * Halim Creates a community.
 <img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario2/CreateNewCommunityBookCharity.png?raw=true" width="250">
 
@@ -36,8 +38,10 @@
 * Then he creates a data of "Book Need" data type.
 <img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario2/New%20Book%20Need.png?raw=true" width="250">
 
-*He creates a data type called "School".
+
+* He creates a data type called "School".
 <img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario2/School%20Type.png?raw=true" width="250">
+
 
 * He defines a school which is "Kocatepe İlkokulu"
 <img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario2/New%20School.png?raw=true" width="250">
