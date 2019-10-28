@@ -1,5 +1,7 @@
 # Glossary
- - **User**: A member of Boğaziçi University can be a user.
+ - **Community Builder**: A member of "Purposeful Community", who created a community.
+ - **Basic User**: A member of "Purposeful Community".
+ - **Admin**: A member who controls all actions in system.
  - **Account**: Each user has an account.
  - **Comment**: Users can comment events.
  - **Sign-up**: Users can register with boun email address and a password.
@@ -13,9 +15,13 @@
 - **1.1.1.2.** The system shall allow the basic user to make and read comments for the post.
 - **1.1.1.3.** The system shall allow the basic user which creates post to approve other user's request to join the activity.
 - **1.1.1.4.** The system shall allow the basic user to make and read comments for the post.
+- **1.1.1.5.** The system shall allow the basic user to create a data.
+#### 1.1.1. Community Builder
+- **1.1.1.1.** Community Builder can create a community specific data types.
+- **1.1.1.2.** Community Builder can block community members.
 #### 1.1.2. Admin
 - **1.1.1.1.** The system shall allow the admin user to delete a post for the activity.
-
+- **1.1.1.2.** The system shall allow the admin user to delete a community.
 #### 1.1.2. User Authentication and Account Management
 ##### 1.1.2.1. Sign Up
 - **1.1.2.1.1.** The system shall allow the user accounts to be only "basic" type.
