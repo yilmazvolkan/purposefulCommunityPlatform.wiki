@@ -9,3 +9,8 @@ Welcome to the Purposeful Community Project wiki page!
 * [Requirements](https://github.com/yilmazvolkan/communityPlatform/wiki/Requirements)
 * [Personas and User Stories](https://github.com/yilmazvolkan/communityPlatform/wiki/Personas)
 * [Mockups](https://github.com/yilmazvolkan/communityPlatform/wiki/Mockups)
+
+# Works Done in 22-28 October 
+* Requirements are updated.
+* MockUp Scenario 1 is updated.
+* MockUp Scenario 2 is created.
