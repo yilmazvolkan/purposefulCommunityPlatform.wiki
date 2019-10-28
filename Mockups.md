@@ -17,8 +17,11 @@
 * Aslıhan created new data type called "Coffee", she now wants to determine one of the community specific data.
 <img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario1/CreateNewCoffeee.png?raw=true" width="250">
 
-* Aslıhan created new data type called "Coffee", she now wants to determine one of the community specific data.
-<img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario1/CreateNewCoffeee.png?raw=true" width="250">
+* After Aslıhan successfully managed to create new community called "", she now wants to determine one of the community specific data type.
+<img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario1/CreateMeetingDataType.png?raw=true" width="250">
+
+* Aslıhan created new data type called "Meeting", she now wants to determine one of the community specific data.
+<img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario1/CreateNewMeeting.png?raw=true" width="250">
 
 * Then, she creates the initial post of community.
 <img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario1/Create%20Post.PNG?raw=true" width="250">
