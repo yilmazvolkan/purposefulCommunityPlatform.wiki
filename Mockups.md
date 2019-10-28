@@ -22,3 +22,23 @@
 
 * Aslıhan created new data type called "Meeting", she now wants to determine one of the community specific data.
 <img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario1/CreateNewMeeting.png?raw=true" width="250">
+
+# Scenario 2 (Aslıhan Keskin)
+## Preconditions
+## Flow
+<img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario2/CreateNewCommunityBookCharity.png?raw=true" width="250">
+
+<img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario2/New%20Book%20Need.png?raw=true" width="250">
+
+<img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario2/School%20Type.png?raw=true" width="250">
+
+
+<img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario2/New%20School.png?raw=true" width="250">
+
+
+<img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario2/Book%20Aid%20Type.png?raw=true" width="250">
+
+
+<img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario2/New%20Book%20Aid.png?raw=true" width="250">
+
+
