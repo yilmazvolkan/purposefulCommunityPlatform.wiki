@@ -21,13 +21,14 @@ Aslıhan logs into system with her "boun.edu.tr" university mail address on her 
 
 ## Background
 
-* Halim is 32 years old and he is living in İstanbul. Her father is from Turkey. She loves drinking coffee and trying new coffee recipes. She likes travelling and spending time in coffee shops. She wants to find and meet people like her to share her experience. She also wants to create events for tasting different coffee flavors to discuss on unique features of coffee beans. 
+* Halim is 32 years old and he is living in İstanbul. He is a businessman in travelling sector. He earns money. He wants to give a favor with some of his earnings. However, he can't find a reliable channel to make charity. He searchs a channel to make this donation.
 
 ## Goals
 
-* Aslıhan wants to create a community called "coffee lovers".
-* She wants to add coffee item so that when a person wants to share a post, he/she needs to select particular features from the menu that is determined by Aslıhan. 
+* Halim wants to find people think as him.
+* He wants to make a charity.
+* He wants to find real needy people.
 
 ## User Story
 
-Aslıhan logs into system with her "boun.edu.tr" university mail address on her Android mobile phone. Then she creates a community called "coffee lovers". Afterwards, she wants to determine coffee item that is going to be used when somebody creates a post. She enters some fields and possible values for each field.
+Halim logs into system with her "boun.edu.tr" university mail address on her Android mobile phone. After that, he creates a community called "Boğaziçi TGV". Then, he wants to create 3 data types, which are "school","book","book aid". Then he create data example for each data type. So that, he can announce his request to  another people.
