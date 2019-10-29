@@ -33,8 +33,11 @@
 ##### 1.1.2.2. Sign In
 - **1.1.2.2.1.** The system shall allow users to sign in only using their eduroam-university email address and password.
 
-#### 1.1.5. Comments
-- **1.1.5.1.** The system shall allow all users except basic to comment on community specific data.
+#### 1.1.3. Community Data
+- **1.1.3.1.** The system shall allow that each community data is created from a template that has been created already in the community
+
+#### 1.1.4. Comments
+- **1.1.4.1.** The system shall allow all users except basic to comment on community specific data.
 
 ### 1.2. System Requirements
 
