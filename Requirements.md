@@ -1,9 +1,11 @@
 # Glossary
- - **Community Builder**: A member of "Purposeful Community", who created a community.
- - **Basic User**: A member of "Purposeful Community".
+ - **Basic User**: A person who is signed into system. Basic user can view communities and send a request to join one. Basic user can view community data if the community is not private. 
+ - **Member User**: A member of "Purposeful Community". In addition to basic user rights, member user can create, edit, and delete community data.
+ - **Community Builder**: A member of "Purposeful Community", who created the community. Community builders have all the rights given to the member users.
  - **Admin**: A member who controls all actions in system.
- - **Account**: Each user has an account.
- - **Comment**: Users can comment events.
+ - **Community**: A purposeful group that serves for common goal and created by a community builder. It might be either private or public.
+ - **Account**: Each user has an account in the system.
+ - **Comment**: Users can comment events in a community if they are member of the community.
  - **Sign-up**: Users can register with boun email address and a password.
 
 *** 
