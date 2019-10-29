@@ -1,6 +1,6 @@
 # Aslıhan Keskin
 
-![aslihan](https://image.freepik.com/free-photo/cheerful-asian-coffee-lover-enjoying-morning_1262-18808.jpg)
+<img src="https://image.freepik.com/free-photo/cheerful-asian-coffee-lover-enjoying-morning_1262-18808.jpg" width="450">
 
 ## Background
 
@@ -17,7 +17,7 @@ Aslıhan logs into system with her "boun.edu.tr" university mail address on her 
 
 # Halim Zıvalı
 
-![Halim](https://user-images.githubusercontent.com/44062527/67713114-43f5a380-f9d6-11e9-8a2f-5002cda7d27e.jpg)
+<img src="https://user-images.githubusercontent.com/44062527/67713114-43f5a380-f9d6-11e9-8a2f-5002cda7d27e.jpg" width="400">
 
 ## Background
 
@@ -26,10 +26,10 @@ Aslıhan logs into system with her "boun.edu.tr" university mail address on her 
 ## Goals
 
 * Halim wants to create a community as Bogazici TOG.
-* Halim wants to create some community specific data templates so that he can create an aid campaign and for the future other users can create other aid campaigns.
-* After creating templates, he wants to create some community specific data and an aid campaign for his school. 
+* Halim wants to create some community specific data templates so that he can create an aid campaign and for the future other users can create other aid campaigns using them as well.
+* After creating templates, he wants to create some community specific data and an aid campaign for his school finally. 
 
 
 ## User Story
 
-Halim logs into system with his "boun.edu.tr" university mail address on her Android mobile phone. After that, he creates a community called "Boğaziçi TGV". Then, he wants to create 3 data types, which are "school","book","book aid". Then he create data example for each data type. So that, he can announce his request to  another people.
+Halim logs into system with his "boun.edu.tr" university mail address on her Android mobile phone. After that, he creates a community called "Boğaziçi TOG". Then, he wants to create 3 data types, which are "school","book","book aid". Then he create data example for each data type. So that, he can announce his request to  another people.
