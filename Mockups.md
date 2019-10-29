@@ -23,7 +23,7 @@
 * Aslıhan created new data type called "Meeting", she now wants to determine one of the community specific data.
 <img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario1/CreateNewMeeting.png?raw=true" width="250">
 
-# Scenario 2 (Aslıhan Keskin)
+# Scenario 2 (Halim Zıvalı)
 ## Preconditions
 *  Halim has already been registered to community.
 
