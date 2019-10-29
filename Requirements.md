@@ -2,7 +2,7 @@
  - **Basic User**: A person who is signed into system. Basic user can view communities, send a request to join one or they can create new community.
  - **Member User**: A member of Purposeful Community. In addition to basic user rights, member user can create, edit community specific data and also make comments to community specific data.
  - **Community Builder**: Community builders have all the rights given to the member users and also they can create community specific data template.
- - ** Purposeful Community**: A purposeful group that serves for common goal.
+ - **Purposeful Community**: A purposeful group that serves for common goal.
  - **Community Specific Data Template**: A template for Community Specific Data, created by a community builder. A template consists of a general header and at least 1 property name and type pair.
  - **Community Specific Data**: Created from a template by filling property values corresponding to template property names.
  - **Property Type**: String, Integer, Float, Date.
