@@ -1,11 +1,13 @@
 # Glossary
- - **Basic User**: A person who is signed into system. Basic user can view communities and send a request to join one. Basic user can view community data if the community is not private. 
- - **Member User**: A member of "Purposeful Community". In addition to basic user rights, member user can create, edit, and delete community data.
- - **Community Builder**: A member of "Purposeful Community", who created the community. Community builders have all the rights given to the member users.
- - **Admin**: A member who controls all actions in system.
- - **Community**: A purposeful group that serves for common goal and created by a community builder. It might be either private or public.
+ - **Basic User**: A person who is signed into system. Basic user can view communities, send a request to join one or they can create new community.
+ - **Member User**: A member of Purposeful Community. In addition to basic user rights, member user can create, edit community specific data and also make comments to community specific data.
+ - **Community Builder**: Community builders have all the rights given to the member users and also they can create community specific data template.
+ - ** Purposeful Community**: A purposeful group that serves for common goal.
+ - **Community Specific Data Template**: A template for Community Specific Data, created by a community builder. A template consists of a general header and at least 1 property name and type pair.
+ - **Community Specific Data**: Created from a template by filling property values corresponding to template property names.
+ - **Property Type**: String, Integer, Float, Date.
  - **Account**: Each user has an account in the system.
- - **Comment**: Users can comment events in a community if they are member of the community.
+ - **Comment**: User statements under community specific data in the community.
  - **Sign-up**: Users can register with boun email address and a password.
 
 *** 
@@ -13,14 +15,13 @@
 ## 1. Functional Requirements
 ### 1.1. User Requirements
 #### 1.1.1. Basic User
-- **1.1.1.1.** The system shall allow the basic user to create and edit a post for the activity.
-- **1.1.1.2.** The system shall allow the basic user to make and read comments for the post.
-- **1.1.1.3.** The system shall allow the basic user which creates post to approve other user's request to join the activity.
-- **1.1.1.4.** The system shall allow the basic user to make and read comments for the post.
-- **1.1.1.5.** The system shall allow the basic user to create a data.
-#### 1.1.1. Community Builder
-- **1.1.1.1.** Community Builder can create a community specific data types.
-- **1.1.1.2.** Community Builder can block community members.
+- **1.1.1.1.** The system shall allow the basic user to view community name description.
+- **1.1.1.2.** The system shall allow the basic user to send a request to join a community.
+#### 1.1.2. Member User
+- **1.1.2.1.** The system shall allow the member user to make, read, and edit community specific data.
+- **1.1.2.2.** The system shall allow the member user to make, read, and edit comments for the community specific data.
+#### 1.1.3. Community Builder
+- **1.1.3.1.** Community builder can create a new community.
 #### 1.1.2. Admin
 - **1.1.1.1.** The system shall allow the admin user to delete a post for the activity.
 - **1.1.1.2.** The system shall allow the admin user to delete a community.
