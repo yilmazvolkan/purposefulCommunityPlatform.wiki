@@ -5,7 +5,7 @@
  - **Purposeful Community**: A purposeful group that serves for common goal.
  - **Community Specific Data Template**: A template for Community Specific Data, created by a community builder. A template consists of a general header and at least 1 property name and type pair.
  - **Community Specific Data**: Created from a template by filling property values corresponding to template property names.
- - **Property Type**: String, Integer, Float, Date.
+ - **Property Type**: String, Integer, Float, Date are default and user defined types.
  - **Account**: Each user has an account in the system.
  - **Comment**: User statements under community specific data in the community.
  - **Sign-up**: Users can register with boun email address and a password.
