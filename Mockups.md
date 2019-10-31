@@ -11,10 +11,10 @@
 * Aslıhan wants to create her own community. Thus, she clicks on **create new** button. This action leads Aslıhan to new screen to create a community. 
 <img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario1/3_createCommunity.jpeg" width="250">
 
-* After Aslıhan successfully managed to create new community called **Coffee lovers**, she now wants to determine one of the community specific data type. Simply, she clicks "+" symbol to create a type.
+* After Aslıhan successfully managed to create new community called **Coffee lovers**, she now wants to determine one of the community specific data type. To do so, first she must determine templates. Simply, she clicks "+" symbol to create a type.
 <img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario1/4_communityMain.jpeg" width="250">
 
-* Aslıhan wants to create new data type template called **Coffee**.
+* Aslıhan wants to create new community specific data type template called **Coffee**.
 <img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario1/5_coffeeTemplate.jpeg" width="250">
 
 * Aslıhan created new data type template called **Coffee**, she now wants to add more template. **Meeting** and **Coffee Meeting** respectively.
