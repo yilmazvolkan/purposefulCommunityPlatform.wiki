@@ -34,25 +34,17 @@
 
 ## Flow
 
-* Halim Creates a community.
-<img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario2/CreateNewCommunityBookCharity.png?raw=true" width="250">
+* Halim decides to create a new community called **Bogazici TOG**.
+<img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario2/1_createCom.jpeg" width="250">
 
-* Then he creates a data type.
-<img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario2/Book%20Need%20Type.png?raw=truee" width="250">
+* Then he adds community specific data templates. **Book**, **School**, and **Book Aid** respectively.
+<img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario2/2_tempBook.jpeg" width="250">
+<img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario2/3_tempSchool.jpeg" width="250">
+<img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario2/4_tempBookaid.jpeg" width="250">
 
-* Then he creates a data of "Book Need" data type.
-<img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario2/New%20Book%20Need.png?raw=true" width="250">
+* Halim created community specific data type templates, he now wants to determine the community specific data for **Book** and **School**.
+<img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario2/6_addBook.jpeg" width="250">
+<img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario2/5_addSchool.jpeg" width="250">
 
-
-* He creates a data type called "School".
-<img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario2/School%20Type.png?raw=true" width="250">
-
-
-* He defines a school which is "Kocatepe İlkokulu"
-<img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario2/New%20School.png?raw=true" width="250">
-
-* Afterwards, Halim define another data type "book aid".
-<img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario2/Book%20Aid%20Type.png?raw=true" width="250">
-
-* At the end, he defines a new book aid campaign to share another people.
-<img src="https://github.com/yilmazvolkan/communityPlatform/blob/master/res/scenario2/New%20Book%20Aid.png?raw=true" width="250">
+* Finally, Halim define **Book Aid** to help his primary school.
+<img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario2/7_finalAid.jpeg" width="250">
