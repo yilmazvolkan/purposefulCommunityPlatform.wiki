@@ -19,8 +19,6 @@
 
 * Aslıhan created new data type template called **Coffee**, she now wants to add more template. **Meeting** and **Coffee Meeting** respectively.
 <img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario1/6_meetingTemplate.jpeg" width="250">
-
-* Template for **Coffee Meeting** now.
 <img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario1/7_meetingCoffeeTemp.jpeg" width="250">
 
 * Aslıhan created community specific data type templates, she now wants to determine the community specific data for **Coffee** and **Meeting**.
