@@ -1,0 +1,1 @@
+![Create Template Sequence Diagram](https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/diagrams/createTemplate.png)
