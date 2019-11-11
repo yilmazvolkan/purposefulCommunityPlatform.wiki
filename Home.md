@@ -3,6 +3,7 @@ Welcome to the Purposeful Community Project wiki page!
 # Meetings
 * [Week 1 Meeting](https://github.com/yilmazvolkan/communityPlatform/wiki/Week-1-Meeting)
 * [Week 2 Meeting](https://github.com/yilmazvolkan/communityPlatform/wiki/Week-2-Meeting)
+* [Week 3 Meeting](https://github.com/yilmazvolkan/communityPlatform/wiki/Week-3-Meeting)
 
 
 # Project
