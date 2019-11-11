@@ -21,12 +21,8 @@
 <img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario1/6_meetingTemplate.jpeg" width="250">
 <img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario1/7_meetingCoffeeTemp.jpeg" width="250">
 
-* Aslıhan created community specific data type templates, she now wants to determine the community specific data for **Coffee** and **Meeting**.
-<img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario1/8_createCoffee.jpeg" width="250">
-<img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario1/9_createMeeting.jpeg" width="250">
-
-* Finally, Aslıhan wants to create a **Coffee Meeting** to meet and discuss with other people.
-<img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario1/10_createFinal.jpeg" width="250">
+* Aslıhan created community specific data type templates, she now wants to create a **Coffee Meeting** to meet and discuss with other people finally.
+<img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario1/createTotal.jpeg" width="250">
 
 # Scenario 2 (Halim Zıvalı)
 ## Preconditions
@@ -42,9 +38,5 @@
 <img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario2/3_tempSchool.jpeg" width="250">
 <img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario2/4_tempBookaid.jpeg" width="250">
 
-* Halim created community specific data type templates, he now wants to determine the community specific data for **Book** and **School**.
-<img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario2/6_addBook.jpeg" width="250">
-<img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario2/5_addSchool.jpeg" width="250">
-
-* Finally, Halim define **Book Aid** to help his primary school.
-<img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario2/7_finalAid.jpeg" width="250">
+* Halim created community specific data type templates, he now wants to determine the community specific data for **Book** and **School** and finally define **Book Aid** to help his primary school.
+<img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario2/createTotalAid.jpeg" width="250">
