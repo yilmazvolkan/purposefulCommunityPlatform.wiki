@@ -1,5 +1,9 @@
 Welcome to the Purposeful Community Project wiki page!
 
+# Backend API Documentation
+[Purposeful Community API Documentation](http://18.184.25.234:8080/swagger-ui.html#)
+
+
 # Meetings
 * [Week 1 Meeting](https://github.com/yilmazvolkan/communityPlatform/wiki/Week-1-Meeting)
 * [Week 2 Meeting](https://github.com/yilmazvolkan/communityPlatform/wiki/Week-2-Meeting)
