@@ -41,4 +41,4 @@
 <img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario4/search1.jpeg" width="250">
 
 * Halim views the corresponding search in the screen.
-<img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario4/search2.jpeg" width="250">
+<img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario4/search2.png" width="250">
