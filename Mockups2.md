@@ -34,5 +34,11 @@
 <img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario4/2_tempBook.jpeg" width="250">
 <img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario4/4_tempBookaid.jpeg" width="250">
 
-* Halim created community specific data type templates, he now wants to determine the community specific data for **Book** and **School** and finally define **Book Aid** to help his primary school.
+* Halim created community specific data type templates, he now wants to determine the community specific data for **Book** and **School** and finally define **Book Aid** to help his primary school. He can see his post shared in main feed.
 <img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario4/createTotalAid.jpeg" width="250">
+
+* Halim wants to search a **kitap yardımı** object with the location of **mardin** and clicks to search icon.
+<img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario4/search1.jpeg" width="250">
+
+* Halim views the corresponding search in the screen.
+<img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario4/search2.jpeg" width="250">
