@@ -26,13 +26,13 @@
 # Scenario 2 (Halim Zıvalı)
 ## Preconditions
 *  Halim has already been registered to community.
+* Halim has already created a new community called **Bogazici TOG**.
 
 ## Flow
 
-* Halim has already created a new community called **Bogazici TOG**.
-* Then he adds community specific data templates. **Book**, **School**, and **Book Aid** respectively.
+* Halim adds community specific data templates. **Book**, **School**, and **Book Aid** respectively.
 <img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario4/2_tempBook.jpeg" width="250">
 <img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario4/4_tempBookaid.jpeg" width="250">
 
 * Halim created community specific data type templates, he now wants to determine the community specific data for **Book** and **School** and finally define **Book Aid** to help his primary school.
-<img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario2/createTotalAid.jpeg" width="250">
+<img src="https://github.com/yilmazvolkan/purposefulCommunityPlatform/blob/master/res/scenario4/createTotalAid.jpeg" width="250">
