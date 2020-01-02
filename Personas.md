@@ -25,9 +25,9 @@ Aslıhan logs into system with her "boun.edu.tr" university mail address on her 
 
 ## Goals
 
-* Halim wants to create a community as Bogazici TOG.
 * Halim wants to create some community specific data templates so that he can create an aid campaign and for the future other users can create other aid campaigns using them as well.
 * After creating templates, he wants to create some community specific data and an aid campaign for his school finally. 
+* Finally he wants to make sure whether any previous aid campaign in the community for **Mardin**. Therefore, he searches **Mardin** located **okul yardımı** objects.
 
 
 ## User Story
